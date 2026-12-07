@@ -5,8 +5,8 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve --proxy-config proxy.conf.json",
-    "mock": "node mock/server.js",
-    "dev": "concurrently \"npm:mock\" \"npm:start\""
+    "mock": "wait-on -t 120000 http-get://localhost:4200 && node mock/server.js",
+    "dev": "concurrently \"npm:start\" \"npm:mock\""
   },
   "dependencies": {
     "@angular/common": "^19.2.0",
@@ -25,6 +25,7 @@
     "@angular/cli": "^19.2.0",
     "@angular/compiler-cli": "^19.2.0",
     "concurrently": "^9.0.0",
-    "typescript": "~5.8.0"
+    "typescript": "~5.8.0",
+    "wait-on": "^8.0.0"
   }
 }
