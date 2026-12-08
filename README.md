@@ -1,4 +1,4 @@
-# Angular Exercise — Account Settings
+# Angular Exercise ‚Äî Account Settings
 
 About 25 minutes. Use whatever AI tooling you normally use. Share your screen and talk us through it.
 
@@ -9,11 +9,11 @@ npm install
 npm run dev
 ```
 
-App on http://localhost:4200 · mock API on http://localhost:3000 (proxied at `/api`)
+App on http://localhost:4200 ¬∑ mock API on http://localhost:4300 (proxied at `/api`)
 
 ---
 
-## Part A — Angular (~15 min)
+## Part A ‚Äî Angular (~15 min)
 
 Build the **Account settings** form in `src/app/profile/`.
 
@@ -28,7 +28,7 @@ Build the **Account settings** form in `src/app/profile/`.
 1. On load, `GET /api/profile` and fill the form with what comes back.
 2. On save, `PUT /api/profile` and tell the user whether it worked.
 
-## Part B — Node / Express (~10 min)
+## Part B ‚Äî Node / Express (~10 min)
 
 Open `mock/server.js` and look at what the browser receives when the save fails.
 Make that safe.
@@ -36,4 +36,4 @@ Make that safe.
 ---
 
 Notes: this app is NgModule-style (`standalone: false`) on purpose. `PUT /api/profile`
-fails about one time in three — that is deliberate.
+fails about one time in three ‚Äî that is deliberate.
